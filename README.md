@@ -3,46 +3,49 @@
 ![Heart Failure Prediction Banner](assets/banner.png)
 
 ## Project Overview
-The Heart Failure Prediction WebApp is a modern, high-fidelity application that leverages machine learning to predict a patient's risk of heart disease based on clinical parameters. Built entirely on a custom-designed Streamlit architecture, it delivers a robust Random Forest model through an exact replica of the Stitch AI UI/UX design.
+The Heart Failure Prediction WebApp is a modern, high-fidelity application that leverages machine learning to predict a patient's risk of heart disease based on clinical parameters. Built entirely on a Native Streamlit Multipage architecture, it delivers a robust Random Forest model through an intuitive and structurally sound UI/UX design.
 
 ## Features
-- **100% Design Fidelity**: Utilizes Streamlit Custom Components (Vanilla HTML/JS) to preserve the exact Tailwind styling from Stitch AI.
-- **Machine Learning**: Predicts cardiovascular risk using an optimized `scikit-learn` Random Forest Classifier.
-- **Dynamic Analysis**: Automatically injects predictive probabilities and generates personalized clinical recommendations on the Results dashboard.
-- **Single Page Application Experience**: Native Streamlit elements are hidden to provide a seamless, modern web app flow.
+- **Native Streamlit Multipage Architecture**: Utilizes Streamlit's `st.navigation` and `pages/` directory structure for seamless, robust page transitions (Home, Predict, Results, Analytics, About, Privacy, Terms, Contact).
+- **Machine Learning**: Predicts cardiovascular risk using an optimized `scikit-learn` Random Forest Classifier (`heart_failure_model.pkl`).
+- **Dynamic Analysis**: Automatically calculates predictive probabilities and generates personalized clinical recommendations on the Results dashboard.
 - **Client-Side Validation**: Ensures rigorous input validation before predictions are dispatched to the server.
 
-## Screenshots
-*(Add screenshots of the Home, Predict, and Results pages here)*
-
-## Installation
+## Installation & How to Run on Your Device
 
 ### Prerequisites
 - Python 3.8+
-- pip
+- Git
 
 ### Setup
-1. Clone the repository:
+1. **Clone the repository**:
    ```bash
    git clone https://github.com/Mahin499/Heart-Failure-Prediction-WebApp.git
    cd Heart-Failure-Prediction-WebApp
    ```
-2. Create and activate a virtual environment (optional but recommended):
-   ```bash
-   python -m venv .venv
-   source .venv/bin/activate  # On Windows use: .\.venv\Scripts\activate
-   ```
-3. Install dependencies:
+2. **Create and activate a virtual environment (Recommended)**:
+   - On **Windows**:
+     ```powershell
+     python -m venv .venv
+     .\.venv\Scripts\activate
+     ```
+   - On **macOS/Linux**:
+     ```bash
+     python3 -m venv .venv
+     source .venv/bin/activate
+     ```
+3. **Install dependencies**:
    ```bash
    pip install -r requirements.txt
    ```
 
-## Usage
-Run the application using Streamlit:
+### Running the Application
+To run the application locally on your device, execute the following command:
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
-This will launch the app on `http://localhost:8501`. Navigate through the application to read about the model, enter patient metrics, and instantly receive risk assessments.
+This will launch the app in your default web browser at `http://localhost:8501`. 
+Navigate through the application to read about the model, enter patient metrics on the prediction page, and instantly receive risk assessments!
 
 ## Model Information
 - **Algorithm**: Random Forest Classifier
@@ -50,18 +53,14 @@ This will launch the app on `http://localhost:8501`. Navigate through the applic
 - **Preprocessing**: Robust scaling applied identically to the underlying training dataset for maximum precision. Categorical attributes undergo direct ordinal mapping matching the `pandas` `.cat.codes` standard.
 
 ## Folder Structure
-```
+```text
 Heart-Failure-Prediction-WebApp/
-│
-├── .streamlit/             # Streamlit specific configurations (if any)
 ├── assets/                 # Images and icons used in the UI
-├── components/             # Streamlit Custom Components (compiled Vanilla HTML/JS)
 ├── docs/                   # Product documentation (PRD, Architecture, Problem Statement)
 ├── model/                  # Training scripts and artifacts
-├── stitch_heartpredict_ai_dashboard/ # Source Stitch AI HTML exports
-├── utils/                  # Backend ML prediction pipeline script
+├── pages/                  # Streamlit Native Multipage Python Scripts (1_home.py, 2_predict.py, etc.)
+├── utils/                  # Backend ML prediction pipeline and UI shared components
 ├── app.py                  # Main Streamlit application router and logic
-├── build.py                # Build script for parsing HTML into components
 ├── heart_failure_model.pkl # Trained Random Forest Model
 ├── requirements.txt        # Python dependencies
 └── README.md
@@ -76,8 +75,3 @@ This application is fully optimized for **Streamlit Community Cloud**:
 
 ## License
 MIT License. See `LICENSE` for more information.
-
-## Future Improvements
-- **Model Retraining Pipeline**: Add endpoints for doctors to submit ground-truth corrections.
-- **Extended Visualizations**: Plotting dynamic confidence intervals in the analytics page.
-- **Cloud Database Integration**: Securely log anonymized inference requests for performance monitoring.
