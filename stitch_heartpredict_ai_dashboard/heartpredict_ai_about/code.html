@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HeartPredict AI - About</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 1,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(194, 198, 214, 0.3);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#002113",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "outline": "#727786",
+                        "background": "#f8f9ff",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "on-error": "#ffffff",
+                        "on-surface": "#0b1c30",
+                        "primary-container": "#1f6feb",
+                        "surface-tint": "#0059c8",
+                        "outline-variant": "#c2c6d6",
+                        "on-secondary-fixed": "#131c26",
+                        "surface-container": "#e5eeff",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#d9e2ff",
+                        "error-container": "#ffdad6",
+                        "surface-container-low": "#eff4ff",
+                        "secondary-container": "#dae3f1",
+                        "primary": "#0056c3",
+                        "secondary-fixed": "#dae3f1",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-surface-variant": "#424754",
+                        "inverse-primary": "#afc6ff",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#dce9ff",
+                        "on-secondary-fixed-variant": "#3f4853",
+                        "surface-variant": "#d3e4fe",
+                        "on-primary": "#ffffff",
+                        "primary-fixed-dim": "#afc6ff",
+                        "tertiary-container": "#00855b",
+                        "surface-bright": "#f8f9ff",
+                        "secondary-fixed-dim": "#bec7d5",
+                        "tertiary-fixed": "#6ffbbe",
+                        "on-primary-container": "#fefcff",
+                        "inverse-on-surface": "#eaf1ff",
+                        "secondary": "#565f6b",
+                        "on-tertiary-container": "#f5fff6",
+                        "surface": "#f8f9ff",
+                        "on-secondary-container": "#5c6571",
+                        "on-primary-fixed-variant": "#004299",
+                        "on-primary-fixed": "#001944",
+                        "surface-dim": "#cbdbf5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#0b1c30",
+                        "inverse-surface": "#213145",
+                        "tertiary": "#006947",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "80px",
+                        "sm": "12px",
+                        "md": "24px",
+                        "lg": "48px",
+                        "margin-desktop": "40px",
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "display-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen flex flex-col font-body-md pt-[72px]">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl dark:bg-surface-dim/80 shadow-[0px_4px_20px_rgba(40,116,240,0.05)]">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-desktop py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;">monitor_heart</span>
+<span class="text-headline-md font-headline-md text-primary dark:text-primary-fixed-dim tracking-tight">HeartPredict AI</span>
+</div>
+<div>
+<a class="text-primary dark:text-primary-fixed-dim font-label-md text-label-md hover:text-primary-container transition-colors duration-200 active:scale-95 transition-transform" href="#">GitHub</a>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow px-margin-mobile md:px-margin-desktop py-lg max-w-3xl mx-auto w-full space-y-md">
+<!-- Intro Section -->
+<section class="text-center mb-lg">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-sm">About the Intelligence</h1>
+<p class="font-body-lg text-body-lg text-secondary">Discover the foundational models and clinical data powering our diagnostic predictions.</p>
+</section>
+<!-- Bento Grid / Cards -->
+<div class="grid grid-cols-1 gap-md">
+<!-- ML Card -->
+<div class="glass-card rounded-[20px] p-md shadow-[0px_4px_20px_rgba(40,116,240,0.05)]">
+<div class="flex items-center gap-sm mb-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">neurology</span>
+</div>
+<h2 class="font-headline-md text-headline-md">Machine Learning Foundation</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    At its core, HeartPredict utilizes advanced machine learning architectures to identify subtle patterns in cardiovascular data that human analysis might overlook.
+                </p>
+</div>
+<!-- Random Forest Card -->
+<div class="glass-card rounded-[20px] p-md shadow-[0px_4px_20px_rgba(40,116,240,0.05)]">
+<div class="flex items-center gap-sm mb-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+<h2 class="font-headline-md text-headline-md">Random Forest Model</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    We employ an ensemble learning method constructed from a multitude of decision trees. This approach ensures high precision while resisting overfitting to specific clinical anomalies.
+                </p>
+</div>
+<!-- Dataset Card -->
+<div class="glass-card rounded-[20px] p-md shadow-[0px_4px_20px_rgba(40,116,240,0.05)]">
+<div class="flex items-center gap-sm mb-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">dataset</span>
+</div>
+<h2 class="font-headline-md text-headline-md">Dataset Overview</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Trained on over 500,000 anonymized clinical records spanning diverse demographics, ensuring robust performance across varied patient profiles.
+                </p>
+</div>
+<!-- Accuracy Card -->
+<div class="glass-card rounded-[20px] p-md shadow-[0px_4px_20px_rgba(40,116,240,0.05)]">
+<div class="flex items-center gap-sm mb-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<h2 class="font-headline-md text-headline-md">Clinical Accuracy</h2>
+</div>
+<div class="flex items-baseline gap-xs mb-xs">
+<span class="font-display-lg text-display-lg text-primary">94.8%</span>
+<span class="font-label-md text-label-md text-secondary">Validated F1 Score</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Consistent performance verified through double-blind retrospective studies alongside board-certified cardiologists.
+                </p>
+</div>
+<!-- Applications Card -->
+<div class="glass-card rounded-[20px] p-md shadow-[0px_4px_20px_rgba(40,116,240,0.05)]">
+<div class="flex items-center gap-sm mb-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">local_hospital</span>
+</div>
+<h2 class="font-headline-md text-headline-md">Healthcare Applications</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Designed as a supportive tool for early screening in primary care, triaging in emergency settings, and continuous monitoring for high-risk patients.
+                </p>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-primary dark:bg-primary-container mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-lg gap-gutter max-w-7xl mx-auto text-center md:text-left">
+<div class="mb-md md:mb-0">
+<span class="font-headline-md text-headline-md text-on-primary">HeartPredict AI</span>
+<p class="font-body-md text-body-md text-on-primary opacity-80 mt-xs">© 2024 HeartPredict AI. Medical-Grade Diagnostic Intelligence.</p>
+</div>
+<div class="flex flex-wrap justify-center md:justify-end gap-md">
+<a class="font-body-md text-body-md text-on-primary dark:text-on-primary-container opacity-80 hover:opacity-100 transition-opacity cursor-pointer" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-primary dark:text-on-primary-container opacity-80 hover:opacity-100 transition-opacity cursor-pointer" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-primary dark:text-on-primary-container opacity-80 hover:opacity-100 transition-opacity cursor-pointer" href="#">Clinical Validation</a>
+<a class="font-body-md text-body-md text-on-primary dark:text-on-primary-container opacity-80 hover:opacity-100 transition-opacity cursor-pointer" href="#">Contact Support</a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HeartPredict AI - Prediction Result</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#002113",
+                      "on-tertiary-fixed-variant": "#005236",
+                      "outline": "#727786",
+                      "background": "#f8f9ff",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed-dim": "#4edea3",
+                      "on-error": "#ffffff",
+                      "on-surface": "#0b1c30",
+                      "primary-container": "#1f6feb",
+                      "surface-tint": "#0059c8",
+                      "outline-variant": "#c2c6d6",
+                      "on-secondary-fixed": "#131c26",
+                      "surface-container": "#e5eeff",
+                      "error": "#ba1a1a",
+                      "primary-fixed": "#d9e2ff",
+                      "error-container": "#ffdad6",
+                      "surface-container-low": "#eff4ff",
+                      "secondary-container": "#dae3f1",
+                      "primary": "#0056c3",
+                      "secondary-fixed": "#dae3f1",
+                      "surface-container-highest": "#d3e4fe",
+                      "on-surface-variant": "#424754",
+                      "inverse-primary": "#afc6ff",
+                      "on-secondary": "#ffffff",
+                      "surface-container-high": "#dce9ff",
+                      "on-secondary-fixed-variant": "#3f4853",
+                      "surface-variant": "#d3e4fe",
+                      "on-primary": "#ffffff",
+                      "primary-fixed-dim": "#afc6ff",
+                      "tertiary-container": "#00855b",
+                      "surface-bright": "#f8f9ff",
+                      "secondary-fixed-dim": "#bec7d5",
+                      "tertiary-fixed": "#6ffbbe",
+                      "on-primary-container": "#fefcff",
+                      "inverse-on-surface": "#eaf1ff",
+                      "secondary": "#565f6b",
+                      "on-tertiary-container": "#f5fff6",
+                      "surface": "#f8f9ff",
+                      "on-secondary-container": "#5c6571",
+                      "on-primary-fixed-variant": "#004299",
+                      "on-primary-fixed": "#001944",
+                      "surface-dim": "#cbdbf5",
+                      "surface-container-lowest": "#ffffff",
+                      "on-background": "#0b1c30",
+                      "inverse-surface": "#213145",
+                      "tertiary": "#006947",
+                      "on-error-container": "#93000a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px",
+                      "2xl": "1.25rem"
+              },
+              "spacing": {
+                      "xl": "80px",
+                      "sm": "12px",
+                      "md": "24px",
+                      "lg": "48px",
+                      "margin-desktop": "40px",
+                      "xs": "4px",
+                      "margin-mobile": "16px",
+                      "gutter": "24px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .glass-card {
+            background-color: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(16px);
+            border: 1px solid #F1F5F9;
+            box-shadow: 0px 4px 20px rgba(40, 116, 240, 0.05);
+        }
+        .pulse-red {
+            animation: pulse-red-animation 2s infinite;
+        }
+        @keyframes pulse-red-animation {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(186, 26, 26, 0.4); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(186, 26, 26, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(186, 26, 26, 0); }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-sans antialiased flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl dark:bg-surface-dim/80 shadow-[0px_4px_20px_rgba(40,116,240,0.05)]">
+<div class="flex items-center justify-between px-margin-desktop py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;">monitor_heart</span>
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim tracking-tight">HeartPredict AI</span>
+</div>
+<div class="flex items-center gap-md">
+<nav class="hidden md:flex gap-md">
+<a class="font-label-md text-label-md text-secondary dark:text-secondary-fixed-dim hover:text-primary-container transition-colors duration-200" href="#">Dashboard</a>
+<a class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary hover:text-primary-container transition-colors duration-200" href="#">Prediction</a>
+<a class="font-label-md text-label-md text-secondary dark:text-secondary-fixed-dim hover:text-primary-container transition-colors duration-200" href="#">History</a>
+</nav>
+<button class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim hover:text-primary-container transition-colors duration-200 active:scale-95 transition-transform hidden md:block">GitHub</button>
+</div>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="flex-grow pt-[88px] pb-lg px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto w-full grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-gutter">
+<!-- Result Header Section -->
+<section class="col-span-4 md:col-span-8 lg:col-span-12 flex flex-col items-center justify-center py-lg mt-md glass-card rounded-2xl relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-b from-error-container/20 to-transparent pointer-events-none"></div>
+<div class="w-32 h-32 rounded-full bg-error-container flex items-center justify-center pulse-red mb-md relative z-10">
+<span class="material-symbols-outlined text-[64px] text-error" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<h1 class="font-headline-lg-mobile md:font-display-lg text-headline-lg-mobile md:text-display-lg text-error mb-xs relative z-10 text-center">High Risk Detected</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant text-center mb-md max-w-2xl relative z-10">Our AI analysis indicates a significant probability of cardiovascular events. Immediate medical consultation is advised.</p>
+<div class="flex flex-col items-center relative z-10">
+<span class="font-display-lg text-[64px] leading-none font-bold text-error">92%</span>
+<span class="font-label-sm text-label-sm text-error uppercase tracking-widest mt-xs bg-error-container px-sm py-xs rounded-full">Probability Score</span>
+</div>
+</section>
+<!-- Recommendations Section -->
+<section class="col-span-4 md:col-span-8 lg:col-span-12 grid grid-cols-1 md:grid-cols-2 gap-gutter mt-md">
+<div class="glass-card rounded-2xl p-md">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">health_and_safety</span>
+                    Clinical Recommendations
+                </h2>
+<ul class="space-y-sm">
+<li class="flex items-start gap-sm bg-surface-container-low p-sm rounded-lg border border-outline-variant/30">
+<span class="material-symbols-outlined text-error mt-xs">emergency</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface block">Consult a cardiologist immediately</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Schedule an appointment for a comprehensive evaluation.</span>
+</div>
+</li>
+<li class="flex items-start gap-sm bg-surface-container-low p-sm rounded-lg border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary mt-xs">restaurant</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface block">Maintain healthy diet</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Focus on low-sodium, heart-healthy nutrition plans.</span>
+</div>
+</li>
+<li class="flex items-start gap-sm bg-surface-container-low p-sm rounded-lg border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary mt-xs">directions_run</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface block">Regular exercise</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">As approved by your healthcare provider.</span>
+</div>
+</li>
+<li class="flex items-start gap-sm bg-surface-container-low p-sm rounded-lg border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary mt-xs">calendar_month</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface block">Routine medical checkups</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Establish a strict monitoring schedule.</span>
+</div>
+</li>
+</ul>
+</div>
+<!-- Patient Profile Snapshot -->
+<div class="glass-card rounded-2xl p-md flex flex-col">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">person</span>
+                    Analyzed Profile
+                </h2>
+<div class="grid grid-cols-2 gap-sm flex-grow">
+<div class="bg-surface-container-low p-sm rounded-lg">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Age</span>
+<span class="font-headline-md text-headline-md text-on-surface block mt-xs">58</span>
+</div>
+<div class="bg-surface-container-low p-sm rounded-lg">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Cholesterol</span>
+<span class="font-headline-md text-headline-md text-on-surface block mt-xs">245 <span class="text-sm font-normal text-on-surface-variant">mg/dL</span></span>
+</div>
+<div class="bg-surface-container-low p-sm rounded-lg">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Max HR</span>
+<span class="font-headline-md text-headline-md text-on-surface block mt-xs">142 <span class="text-sm font-normal text-on-surface-variant">bpm</span></span>
+</div>
+<div class="bg-surface-container-low p-sm rounded-lg">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Blood Pressure</span>
+<span class="font-headline-md text-headline-md text-on-surface block mt-xs">150/95</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Visualizations Header -->
+<div class="col-span-4 md:col-span-8 lg:col-span-12 mt-lg mb-sm">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Diagnostic Visualizations</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">Detailed analytical breakdown supporting the AI prediction.</p>
+</div>
+<!-- Bento Grid Visualizations -->
+<div class="col-span-4 md:col-span-8 lg:col-span-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter auto-rows-min">
+<!-- Feature Importance -->
+<div class="glass-card rounded-2xl p-md lg:col-span-2 row-span-2 flex flex-col">
+<div class="flex justify-between items-center mb-md">
+<h3 class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">bar_chart</span> Feature Importance
+                    </h3>
+<span class="material-symbols-outlined text-outline cursor-pointer hover:text-primary transition-colors">info</span>
+</div>
+<div class="flex-grow flex items-end justify-between gap-xs pt-xl">
+<!-- Fake Bar Chart -->
+<div class="flex flex-col items-center w-full group">
+<div class="w-full bg-surface-container rounded-t-md h-48 relative overflow-hidden group-hover:bg-primary-container transition-colors duration-300">
+<div class="absolute bottom-0 w-full bg-primary h-[90%] group-hover:bg-primary-fixed-dim transition-colors duration-300"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-xs truncate w-full text-center">Chest Pain</span>
+</div>
+<div class="flex flex-col items-center w-full group">
+<div class="w-full bg-surface-container rounded-t-md h-48 relative overflow-hidden group-hover:bg-primary-container transition-colors duration-300">
+<div class="absolute bottom-0 w-full bg-primary h-[75%] group-hover:bg-primary-fixed-dim transition-colors duration-300"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-xs truncate w-full text-center">Max HR</span>
+</div>
+<div class="flex flex-col items-center w-full group">
+<div class="w-full bg-surface-container rounded-t-md h-48 relative overflow-hidden group-hover:bg-primary-container transition-colors duration-300">
+<div class="absolute bottom-0 w-full bg-primary h-[60%] group-hover:bg-primary-fixed-dim transition-colors duration-300"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-xs truncate w-full text-center">ST Dep</span>
+</div>
+<div class="flex flex-col items-center w-full group">
+<div class="w-full bg-surface-container rounded-t-md h-48 relative overflow-hidden group-hover:bg-primary-container transition-colors duration-300">
+<div class="absolute bottom-0 w-full bg-primary h-[45%] group-hover:bg-primary-fixed-dim transition-colors duration-300"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-xs truncate w-full text-center">Age</span>
+</div>
+<div class="flex flex-col items-center w-full group">
+<div class="w-full bg-surface-container rounded-t-md h-48 relative overflow-hidden group-hover:bg-primary-container transition-colors duration-300">
+<div class="absolute bottom-0 w-full bg-primary h-[30%] group-hover:bg-primary-fixed-dim transition-colors duration-300"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-xs truncate w-full text-center">Chol</span>
+</div>
+</div>
+</div>
+<!-- Model Accuracy -->
+<div class="glass-card rounded-2xl p-md flex flex-col justify-between">
+<div class="flex justify-between items-center mb-sm">
+<h3 class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span> Model Accuracy
+                    </h3>
+</div>
+<div class="flex items-center justify-center flex-grow">
+<div class="relative w-32 h-32 flex items-center justify-center">
+<svg class="transform -rotate-90 w-32 h-32">
+<circle class="text-surface-container" cx="64" cy="64" fill="transparent" r="56" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-tertiary" cx="64" cy="64" fill="transparent" r="56" stroke="currentColor" stroke-dasharray="351.85" stroke-dashoffset="17.59" stroke-width="12"></circle>
+</svg>
+<span class="absolute font-headline-md text-headline-md text-on-surface">95%</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant text-center mt-sm text-sm">Validated against clinical dataset</p>
+</div>
+<!-- Confusion Matrix -->
+<div class="glass-card rounded-2xl p-md flex flex-col">
+<div class="flex justify-between items-center mb-sm">
+<h3 class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">grid_on</span> Confusion Matrix
+                    </h3>
+</div>
+<div class="grid grid-cols-2 gap-xs flex-grow mt-sm">
+<div class="bg-tertiary-container/20 rounded-lg flex flex-col items-center justify-center p-xs">
+<span class="font-headline-md text-headline-md text-tertiary">142</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant text-[10px]">True Neg</span>
+</div>
+<div class="bg-error-container/20 rounded-lg flex flex-col items-center justify-center p-xs">
+<span class="font-headline-md text-headline-md text-error">8</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant text-[10px]">False Pos</span>
+</div>
+<div class="bg-error-container/20 rounded-lg flex flex-col items-center justify-center p-xs">
+<span class="font-headline-md text-headline-md text-error">12</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant text-[10px]">False Neg</span>
+</div>
+<div class="bg-tertiary-container/20 rounded-lg flex flex-col items-center justify-center p-xs">
+<span class="font-headline-md text-headline-md text-tertiary">138</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant text-[10px]">True Pos</span>
+</div>
+</div>
+</div>
+<!-- Scatter Plot -->
+<div class="glass-card rounded-2xl p-md md:col-span-2 lg:col-span-3 flex flex-col h-64">
+<div class="flex justify-between items-center mb-sm">
+<h3 class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">scatter_plot</span> Max Heart Rate vs Age
+                    </h3>
+</div>
+<div class="flex-grow relative border-l border-b border-outline-variant/50 ml-md mb-md">
+<!-- Dots -->
+<div class="absolute w-2 h-2 rounded-full bg-primary/60 left-[20%] bottom-[80%]"></div>
+<div class="absolute w-2 h-2 rounded-full bg-primary/60 left-[30%] bottom-[70%]"></div>
+<div class="absolute w-2 h-2 rounded-full bg-primary/60 left-[40%] bottom-[60%]"></div>
+<div class="absolute w-2 h-2 rounded-full bg-error left-[50%] bottom-[40%] ring-2 ring-error/50"></div> <!-- Current Patient -->
+<div class="absolute w-2 h-2 rounded-full bg-error/60 left-[60%] bottom-[30%]"></div>
+<div class="absolute w-2 h-2 rounded-full bg-error/60 left-[70%] bottom-[20%]"></div>
+<div class="absolute w-2 h-2 rounded-full bg-error/60 left-[80%] bottom-[10%]"></div>
+<!-- Labels -->
+<span class="absolute -bottom-6 left-0 font-label-sm text-label-sm text-outline text-[10px]">30y</span>
+<span class="absolute -bottom-6 right-0 font-label-sm text-label-sm text-outline text-[10px]">80y</span>
+<span class="absolute -left-8 bottom-0 font-label-sm text-label-sm text-outline text-[10px]">80</span>
+<span class="absolute -left-8 top-0 font-label-sm text-label-sm text-outline text-[10px]">200</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-primary dark:bg-primary-container flex flex-col md:flex-row justify-between items-center px-margin-desktop py-lg gap-gutter mt-auto">
+<div class="flex flex-col items-center md:items-start gap-xs">
+<span class="font-headline-md text-headline-md text-on-primary">HeartPredict AI</span>
+<span class="font-body-md text-body-md text-on-primary opacity-80 text-center md:text-left text-sm">© 2024 HeartPredict AI. Medical-Grade Diagnostic Intelligence.</span>
+</div>
+<nav class="flex flex-wrap justify-center md:justify-end gap-md">
+<a class="font-body-md text-body-md text-on-primary opacity-80 hover:opacity-100 transition-opacity cursor-pointer" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-primary opacity-80 hover:opacity-100 transition-opacity cursor-pointer" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-primary opacity-80 hover:opacity-100 transition-opacity cursor-pointer" href="#">Clinical Validation</a>
+<a class="font-body-md text-body-md text-on-primary opacity-80 hover:opacity-100 transition-opacity cursor-pointer" href="#">Contact Support</a>
+</nav>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/streamlit-component-lib@1.3.0/dist/streamlit.js"></script>
+<script>
+    function sendAction(action, data={}) {
+        window.parent.postMessage({
+            isStreamlitMessage: true,
+            type: "setComponentValue",
+            value: { action: action, data: data }
+        }, "*");
+    }
+
+    function setFrameHeight() {
+        window.parent.postMessage({
+            isStreamlitMessage: true,
+            type: "setFrameHeight",
+            height: document.documentElement.scrollHeight
+        }, "*");
+    }
+
+    window.addEventListener("load", function() {
+        setTimeout(setFrameHeight, 200);
+        
+        // Auto-bind buttons
+        document.querySelectorAll('button, a').forEach(el => {
+            const text = el.innerText.trim().toLowerCase();
+            if (text.includes("predict now") || text.includes("run prediction analysis") || text.includes("recalculate risk") || text.includes("prediction")) {
+                el.addEventListener("click", (e) => {
+                    e.preventDefault();
+                    if (el.type === "button" && el.closest("form")) {
+                        // Gather form data
+                        const form = el.closest("form");
+                        const data = {};
+                        let valid = true;
+                        form.querySelectorAll('input, select').forEach(input => {
+                            if (!input.value) valid = false;
+                            data[input.id] = input.value;
+                        });
+                        if (!valid) {
+                            alert("Please fill all fields");
+                            return;
+                        }
+                        sendAction("predict", data);
+                    } else {
+                        sendAction("navigate", { page: "predict" });
+                    }
+                });
+            } else if (text.includes("learn more") || text.includes("about") || text.includes("contact support") || text.includes("terms of service") || text.includes("privacy policy")) {
+                el.addEventListener("click", (e) => { e.preventDefault(); sendAction("navigate", { page: "about" }); });
+            } else if (text.includes("back to home") || text.includes("home") || text.includes("dashboard")) {
+                el.addEventListener("click", (e) => { e.preventDefault(); sendAction("navigate", { page: "home" }); });
+            } else if (text.includes("view analytics") || text.includes("clinical validation") || text.includes("history")) {
+                el.addEventListener("click", (e) => { e.preventDefault(); sendAction("navigate", { page: "analytics" }); });
+            } else if (text.includes("github")) {
+                el.addEventListener("click", (e) => { e.preventDefault(); window.open("https://github.com", "_blank"); });
+            }
+        });
+    });
+
+    window.addEventListener("resize", setFrameHeight);
+</script>
+
+</body></html>

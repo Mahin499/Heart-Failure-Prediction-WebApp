@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# Local data
+scaler_dump.json
+dump_scaler.py
